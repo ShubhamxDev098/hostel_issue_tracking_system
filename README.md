@@ -252,15 +252,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Authors
 
-**Aditya Jain**
-- GitHub: [@adityajain-27](https://github.com/adityajain-27)
-- Role: Backend Development, Database Design, Deployment
-
-**Sweety**
-- GitHub: [@Sweety3106](https://github.com/Sweety3106)
-- Role: Frontend Development, UI/UX Design
 
 ## 🙏 Acknowledgments
 
@@ -268,9 +260,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Design inspiration from modern SaaS applications
 - Built with ❤️ for improving hostel management
 
-## 📞 Support
 
-For support, email adityaalba27@gmail.com or create an issue in the repository.
 
 ---
 
